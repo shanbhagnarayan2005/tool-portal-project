@@ -8,15 +8,17 @@
 
 ## Project Structure
 
-The repository is nearly empty for now. Keep it simple as it grows:
+Keep it simple as it grows:
 
 ```
-/               project root (this file lives here)
-├── index.html  main page (to be added)
-├── css/        stylesheets
-├── js/         scripts
-└── assets/     images, fonts, icons
+/                     project root (this file lives here)
+├── index.html        portal homepage
+├── tools/            one page per tool (tool-1.html is a placeholder)
+├── css/styles.css    shared styles and light/dark theme colors
+└── js/theme.js       shared light/dark theme toggle
 ```
+
+Add an `assets/` folder (images, fonts, icons) only when it is first needed.
 
 Update this section whenever the layout changes.
 
@@ -40,6 +42,8 @@ A web portal where visitors try small Electrical Engineering tools.
 ### Phases
 
 1. **Phase 1: portal + first tool.** The homepage and the Ohm's law calculator (any two of voltage, current, resistance in; the missing value and power out). Includes the light/dark toggle and responsive layout.
+   - [x] Portal homepage with a placeholder "Tool 1 — coming soon" card that opens `tools/tool-1.html` and returns via "Back to all tools". Styling is simple and neutral until a visual design is chosen.
+   - [ ] Replace the placeholder with the real Ohm's law calculator.
 2. **Phase 2: more tools.** Add further small Electrical Engineering tools, one at a time. To be decided later.
 3. **Phase 3: polish.** To be decided later.
 
