@@ -26,6 +26,23 @@ Update this section whenever the layout changes.
 2. Users can toggle between a light and a dark theme. The default is the light theme.
 3. Text must stay easy to read, with good contrast, in both the light and the dark theme.
 
+## Feature Plan
+
+A web portal where visitors try small Electrical Engineering tools.
+
+### Portal structure
+
+- **Homepage (`index.html`):** site name, a short intro, a theme toggle, and one card per tool.
+- **Opening a tool:** the visitor clicks a tool's card and lands on that tool's own page in `tools/`.
+- **Getting back:** every tool page has a "Back to all tools" link to the homepage, plus the site name in the header.
+- **Adding a new tool later:** add one page in `tools/`, one script in `js/`, and one card on the homepage. Nothing else should need to change.
+
+### Phases
+
+1. **Phase 1: portal + first tool.** The homepage and the Ohm's law calculator (any two of voltage, current, resistance in; the missing value and power out). Includes the light/dark toggle and responsive layout.
+2. **Phase 2: more tools.** Add further small Electrical Engineering tools, one at a time. To be decided later.
+3. **Phase 3: polish.** To be decided later.
+
 ## Rules for Claude
 
 - Explain technical terms in plain language.
