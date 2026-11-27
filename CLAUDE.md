@@ -13,9 +13,11 @@ Keep it simple as it grows:
 ```
 /                     project root (this file lives here)
 ├── index.html        portal homepage
-├── tools/            one page per tool (tool-1.html is a placeholder)
+├── tools/            one page per tool (ohms-law.html is the first)
 ├── css/styles.css    shared styles and light/dark theme colors
-└── js/theme.js       shared light/dark theme toggle
+└── js/
+    ├── theme.js      shared light/dark theme toggle
+    └── ohms-law.js   logic for the Ohm's law calculator
 ```
 
 Add an `assets/` folder (images, fonts, icons) only when it is first needed.
@@ -43,7 +45,7 @@ A web portal where visitors try small Electrical Engineering tools.
 
 1. **Phase 1: portal + first tool.** The homepage and the Ohm's law calculator (any two of voltage, current, resistance in; the missing value and power out). Includes the light/dark toggle and responsive layout.
    - [x] Portal homepage with a placeholder "Tool 1 — coming soon" card that opens `tools/tool-1.html` and returns via "Back to all tools". Styling is simple and neutral until a visual design is chosen.
-   - [ ] Replace the placeholder with the real Ohm's law calculator.
+   - [x] Replaced the placeholder with the real Ohm's law calculator (`tools/ohms-law.html`). Plain units only (volts, amps, ohms, watts), with a short beginner-friendly explanation. Styling is still plain until a visual design is chosen.
 2. **Phase 2: more tools.** Add further small Electrical Engineering tools, one at a time. To be decided later.
 3. **Phase 3: polish.** To be decided later.
 

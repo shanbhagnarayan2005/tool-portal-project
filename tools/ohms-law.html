@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ohm's Law Calculator | EE Tool Portal</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-name" href="../index.html">EE Tool Portal</a>
+      <button id="theme-toggle" class="theme-toggle" type="button">Switch to dark theme</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <a class="back-link" href="../index.html">&larr; Back to all tools</a>
+    <h1>Ohm's Law Calculator</h1>
+    <p class="intro">
+      Ohm's law says <strong>V = I &times; R</strong>: voltage (V, in volts) equals current
+      (I, in amps) times resistance (R, in ohms). Fill in any two of the three boxes and the
+      calculator finds the rest, plus the power (P, in watts) as <strong>P = V &times; I</strong>.
+    </p>
+
+    <form id="ohms-form" novalidate>
+      <div class="field">
+        <label for="voltage">Voltage, V (volts)</label>
+        <input id="voltage" name="voltage" type="text" inputmode="decimal" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="current">Current, I (amps)</label>
+        <input id="current" name="current" type="text" inputmode="decimal" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="resistance">Resistance, R (ohms)</label>
+        <input id="resistance" name="resistance" type="text" inputmode="decimal" autocomplete="off">
+      </div>
+
+      <div class="actions">
+        <button type="submit" class="button">Calculate</button>
+        <button type="button" id="clear" class="button">Clear</button>
+      </div>
+    </form>
+
+    <p id="message" class="error" role="alert"></p>
+
+    <section id="results" aria-live="polite" hidden>
+      <h2>Results</h2>
+      <dl class="results">
+        <dt>Voltage (V)</dt><dd id="out-voltage"></dd>
+        <dt>Current (I)</dt><dd id="out-current"></dd>
+        <dt>Resistance (R)</dt><dd id="out-resistance"></dd>
+        <dt>Power (P)</dt><dd id="out-power"></dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">EE Tool Portal</div>
+  </footer>
+
+  <script src="../js/ohms-law.js"></script>
+</body>
+</html>
